@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=60&pause=1500&color=00F7FF&background=0D1117&center=true&vCenter=true&width=900&height=120&lines=Fly+High!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=75&pause=2500&color=00F7FF&background=000000&center=true&vCenter=true&width=1200&height=150&lines=Fly+High!" />
 </p>
