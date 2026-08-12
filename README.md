@@ -3,7 +3,18 @@
 </p>
 
 # 💫 About Me:
-## 👋 Hi, I'm Dito<br><br>> **Software Engineer · AI/ML Enthusiast · UAV Systems Developer**<br><br>Informatics graduate from **Universitas Sebelas Maret (UNS)** with practical experience across **software engineering, artificial intelligence, and UAV technology**.<br><br>🚀 **Bengawan UV Team Aero**<br>Contributing to the development of software and integrated systems for UAV applications, combining engineering, software, and intelligent technologies.<br><br>💻 **Software Development**<br>Hands-on experience developing **web and Android applications**, working across different stages of the development lifecycle and adapting solutions to real-world requirements.<br><br>🏢 **Industry Experience**<br>Experienced through **professional internship**, gaining exposure to real-world software engineering practices, collaboration, and project development.<br><br>🤖 **Areas of Interest**<br>`Software Engineering` · `AI/ML` · `NLP` · `Web Development` · `Mobile Development` · `UAV Systems`<br><br>> **Building software that goes beyond the screen.**<br>
+
+## Hi, I'm Dito 👋
+
+**Software Engineer · AI/ML Enthusiast · UAV Systems**
+
+Informatics graduate from **Universitas Sebelas Maret (UNS)** with experience in **software development, AI/ML, and UAV systems**.
+
+🚀 **Bengawan UV Team Aero** — developing software and integrated systems for UAV applications.
+
+💻 Experienced in building **web & Android applications** and contributing to **real-world software projects through industry internship**.
+
+**Areas of Interest**<br>`Software Engineering` · `AI/ML` · `NLP` · `Web Development` · `Mobile Development` · `UAV Systems`<br><br>> **Building software that goes beyond the screen.**<br>
 
 
 ## 🌐 Socials:
