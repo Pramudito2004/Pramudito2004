@@ -6,11 +6,11 @@
 
 ## Hi, I'm Dito 👋
 
-**Software Engineer · AI/ML Enthusiast · UAV Systems**
+**Software Engineer · AI/ML Enthusiast · UAV**
 
 Informatics graduate from **Universitas Sebelas Maret (UNS)** with experience in **software development, AI/ML, and UAV systems**.
 
-🚀 **Bengawan UV Team Aero** — developing **software and integrated systems for QuadPlane Tiltrotor UAVs**.
+🚀 **Bengawan UV Team Aero**, developing **software and integrated systems for QuadPlane Tiltrotor UAVs**.
 
 💻 Experienced in building **web & Android applications** and contributing to **real-world software projects through industry internship**.
 
